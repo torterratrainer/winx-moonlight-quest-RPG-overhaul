@@ -1,12 +1,6 @@
 {
-  "version": "0.9.1",
+  "version": "0.1.0",
   "page": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases",
-  "fr": "Mise à jour d'entraînement",
-  "en": "Practice update",
-  "quick": {
-    "from": "0.9.0",
-    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/practice-1/practice-1.zip",
-    "sha256": "af051138c910a1db53a81e136a37cafcba8515653de38d2db07bf3e1d33ed8d2",
-    "bytes": 30000371
-  }
+  "fr": "",
+  "en": ""
 }

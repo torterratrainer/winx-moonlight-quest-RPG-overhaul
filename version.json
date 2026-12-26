@@ -1,6 +1,12 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "page": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases",
-  "fr": "",
-  "en": ""
+  "fr": "Corrigé : la crypte de la Tour Nuage te renvoyait dehors. Bloom garde sa tenue quand tu changes de fille.",
+  "en": "Fixed: the Cloud Tower crypt sent you back out. Bloom keeps her outfit when you switch girls.",
+  "quick": {
+    "from": "0.9.0",
+    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.1/update-0.9.1.zip",
+    "sha256": "447b51fa11f0a619dbd5f89aece14af5d1725f58531e8cd5986356e95ee78a41",
+    "bytes": 1564447
+  }
 }

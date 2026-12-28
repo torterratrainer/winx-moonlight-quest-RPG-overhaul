@@ -1,12 +1,12 @@
 {
-  "version": "0.9.2",
+  "version": "0.9.3",
   "page": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases",
-  "fr": "Corrigé : Bloom garde la tenue de fée choisie pendant le Charmix, et plus de bug de vêtements au début.",
-  "en": "Fixed: Bloom keeps the fairy outfit you pick during Charmix, and her clothes no longer flash at its start.",
+  "fr": "Broche de Bloom au choix, portraits en tenue, squelettes, menus et quêtes corrigés.",
+  "en": "Pick Bloom's brooch, portraits wear your outfit, and skeleton, menu and quest fixes.",
   "quick": {
     "from": "0.9.0",
-    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.2/update-0.9.2.zip",
-    "sha256": "ec2939d781ac93dcbce1f4d2867e6cba524a728150f0369e53ff2017249f3bb4",
-    "bytes": 1564581
+    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3/update-0.9.3.zip",
+    "sha256": "064a651dcd657d65fe36bd3254719aa41ed61c8949d04309eee40a58989f56ed",
+    "bytes": 1622980
   }
 }

@@ -1,12 +1,12 @@
 {
-  "version": "0.9.3",
+  "version": "0.9.3.1",
   "page": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases",
-  "fr": "Broche de Bloom au choix, portraits en tenue, squelettes, menus et quêtes corrigés.",
-  "en": "Pick Bloom's brooch, portraits wear your outfit, and skeleton, menu and quest fixes.",
+  "fr": "Les tenues sombres des cinq filles sont là, et Gueule-de-Nuit n'a plus trop de vie.",
+  "en": "All five girls get their dark outfits, and Mawbloom no longer has far too much health.",
   "quick": {
     "from": "0.9.0",
-    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3/update-0.9.3.zip",
-    "sha256": "064a651dcd657d65fe36bd3254719aa41ed61c8949d04309eee40a58989f56ed",
-    "bytes": 1622980
+    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3.1/update-0.9.3.1.zip",
+    "sha256": "e8398abadfa4df3e4b88a79c4a7fe533a59d57de0d3d3ed3756d117b71566101",
+    "bytes": 71774040
   }
 }

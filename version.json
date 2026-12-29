@@ -1,12 +1,12 @@
 {
-  "version": "0.9.3.2",
+  "version": "0.9.3.3",
   "page": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases",
-  "fr": "Couleurs de Dark Bloom, Flora et Tecna corrigées, scènes du bureau de Faragonda réparées.",
-  "en": "Fixed the colours of Dark Bloom, Flora and Tecna, and the scenes in Faragonda's office.",
+  "fr": "Beaucoup moins de saccades, et un jeu bien plus fluide le soir quand il y a des lucioles.",
+  "en": "Far fewer frame spikes, and a much smoother game in the evening when fireflies are out.",
   "quick": {
     "from": "0.9.0",
-    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3.2/update-0.9.3.2.zip",
-    "sha256": "02252f4d44e30103dcd20949c0bf18a41bce9b426731044530423f3b1e8ba258",
-    "bytes": 86136988
+    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3.3/update-0.9.3.3.zip",
+    "sha256": "474372364686c8831e2078fbea5b6d045d60d4f9cdfb4c256ae6b306e6c85340",
+    "bytes": 86192912
   }
 }

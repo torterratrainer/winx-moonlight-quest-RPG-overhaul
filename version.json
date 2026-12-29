@@ -1,12 +1,12 @@
 {
-  "version": "0.9.3.1",
+  "version": "0.9.3.2",
   "page": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases",
-  "fr": "Les tenues sombres des cinq filles sont là, et Gueule-de-Nuit n'a plus trop de vie.",
-  "en": "All five girls get their dark outfits, and Mawbloom no longer has far too much health.",
+  "fr": "Couleurs de Dark Bloom, Flora et Tecna corrigées, scènes du bureau de Faragonda réparées.",
+  "en": "Fixed the colours of Dark Bloom, Flora and Tecna, and the scenes in Faragonda's office.",
   "quick": {
     "from": "0.9.0",
-    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3.1/update-0.9.3.1.zip",
-    "sha256": "e8398abadfa4df3e4b88a79c4a7fe533a59d57de0d3d3ed3756d117b71566101",
-    "bytes": 71774040
+    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3.2/update-0.9.3.2.zip",
+    "sha256": "02252f4d44e30103dcd20949c0bf18a41bce9b426731044530423f3b1e8ba258",
+    "bytes": 86136988
   }
 }

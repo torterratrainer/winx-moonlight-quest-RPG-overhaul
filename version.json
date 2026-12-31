@@ -1,12 +1,12 @@
 {
-  "version": "0.9.3.3",
+  "version": "0.9.3.4",
   "page": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases",
-  "fr": "Beaucoup moins de saccades, et un jeu bien plus fluide le soir quand il y a des lucioles.",
-  "en": "Far fewer frame spikes, and a much smoother game in the evening when fireflies are out.",
+  "fr": "Plus de son « refusé » quand tu attaques en vol.",
+  "en": "No more \"refused\" sound when you attack while flying.",
   "quick": {
     "from": "0.9.0",
-    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3.3/update-0.9.3.3.zip",
-    "sha256": "474372364686c8831e2078fbea5b6d045d60d4f9cdfb4c256ae6b306e6c85340",
-    "bytes": 86192912
+    "url": "https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/download/v0.9.3.4/update-0.9.3.4.zip",
+    "sha256": "6947006f9eba1cf40acb58e899c128dffc2f95e719e09108ec1ab058f32273b6",
+    "bytes": 86192870
   }
 }

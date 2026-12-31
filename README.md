@@ -2,10 +2,10 @@
 
 A fan-made mod for the PC game *Winx Club: Moonlight Quest*. This page holds its updates.
 
-**The beta is out: version 0.9.3.3.** [Download it here](https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/latest).
+**The beta is out: version 0.9.3.4.** [Download it here](https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/latest).
 
-- **You don't have BepInEx:** take `Winx-RPG-Overhaul-0.9.3.3-with-BepInEx.zip`.
-- **You already have BepInEx 6:** take `Winx-RPG-Overhaul-0.9.3.3.zip`.
+- **You don't have BepInEx:** take `Winx-RPG-Overhaul-0.9.3.4-with-BepInEx.zip`.
+- **You already have BepInEx 6:** take `Winx-RPG-Overhaul-0.9.3.4.zip`.
 
 Copy your save first, close the game, then put everything from the zip in the game folder, next to `WCMQ.exe`. The first start takes a few minutes. The mod is made for version 1.0.6 of the game.
 
@@ -32,10 +32,10 @@ At start the mod reads the small `version.json` file on this page to learn the n
 
 Un mod de fan pour le jeu PC *Winx Club: Moonlight Quest*. Cette page contient ses mises à jour.
 
-**La bêta est sortie : version 0.9.3.3.** [Télécharge-la ici](https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/latest).
+**La bêta est sortie : version 0.9.3.4.** [Télécharge-la ici](https://github.com/torterratrainer/winx-moonlight-quest-RPG-overhaul/releases/latest).
 
-- **Tu n'as pas BepInEx :** prends `Winx-RPG-Overhaul-0.9.3.3-with-BepInEx.zip`.
-- **Tu as déjà BepInEx 6 :** prends `Winx-RPG-Overhaul-0.9.3.3.zip`.
+- **Tu n'as pas BepInEx :** prends `Winx-RPG-Overhaul-0.9.3.4-with-BepInEx.zip`.
+- **Tu as déjà BepInEx 6 :** prends `Winx-RPG-Overhaul-0.9.3.4.zip`.
 
 Copie d'abord ta sauvegarde, ferme le jeu, puis mets tout le contenu du zip dans le dossier du jeu, à côté de `WCMQ.exe`. Le premier lancement prend quelques minutes. Le mod est fait pour la version 1.0.6 du jeu.
 
